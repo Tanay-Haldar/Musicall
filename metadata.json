@@ -1,0 +1,5 @@
+{
+  "name": "Musicall",
+  "description": "Offline-first stealth music player inside a realistic Samsung One UI phone call interface, optimized for PWA and Web-to-APK.",
+  "requestFramePermissions": []
+}
